@@ -24,7 +24,7 @@ name: Dnsmasq-DHCP
 When the `main` branch is ready to be released, follow these steps in order:
 
 1. Bump the version in config.yaml
-2. In Github go to "Releases" and create a new one. The git tag should match **exactly** the new version bumped in config.yaml. The [github pipeline](.github/workflows/publish.yaml) will fail if they don't match.
+2. In Github go to "Releases" and create a new one. The git tag should match **exactly** the new version bumped in config.yaml. The [github pipeline](https://github.com/f18m/ha-addon-dnsmasq-dhcp-server/blob/main/.github/workflows/publish.yaml) will fail if they don't match.
 3. Make sure you have git-cloned the [ha-addons-repo](https://github.com/f18m/ha-addons-repo)
 4. Cd into the `ha-addons-repo`  and run its `bump.sh` script, which will create 1 commit. Push it.
 5. In HomeAssistant UI, go to the "Settings->Addons" page and hit the refresh icon. The new release should be visible in the "stable" channel of the "Dnsmasq-DHCP" addon.
