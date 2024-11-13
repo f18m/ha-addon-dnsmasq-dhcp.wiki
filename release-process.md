@@ -19,7 +19,7 @@ name: Dnsmasq-DHCP
 ```
 
 
-# New release
+# New Release
 
 When the `main` branch is ready to be released, follow these steps in order:
 
