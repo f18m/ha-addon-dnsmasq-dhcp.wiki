@@ -13,7 +13,7 @@ Once the new developments are ready, open a PR to merge the `beta` branch in the
 Once merged, fix the `main` branch config.yaml to look like:
 
 ```
-version: 1.5.2
+version: 4.0.1
 slug: dnsmasq-dhcp
 name: Dnsmasq-DHCP
 ```
