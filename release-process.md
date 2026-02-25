@@ -1,7 +1,14 @@
 # New Developments
 
-When adding new features or doing bugfixes, make sure to commit in the "beta" branch.
-The beta branch should have its config.yaml file configured with:
+When adding new features or doing bugfixes, it's best to push them first in the [beta branch](https://github.com/f18m/ha-addon-dnsmasq-dhcp/tree/beta).
+First of all, checkout the **main** branch and then:
+
+```sh
+make recreate-beta-branch
+```
+
+This will **overwrite** the beta branch with all contents of the main branch.
+The beta branch should have its config.yaml file automatically adjusted with:
 
 ```
 version: beta
