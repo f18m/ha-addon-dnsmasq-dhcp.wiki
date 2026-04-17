@@ -14,6 +14,7 @@ The beta branch should have its config.yaml file automatically adjusted with:
 version: beta
 slug: dnsmasq-dhcp-beta
 name: Dnsmasq-DHCP BETA
+stage: experimental
 ```
 
 To test these new developments:
@@ -30,8 +31,10 @@ Once merged, fix the `main` branch config.yaml to look like:
 version: 4.0.1
 slug: dnsmasq-dhcp
 name: Dnsmasq-DHCP
+stage: stable
 ```
 
+These changes can be done by running `make adjust-config-for-main-branch`.
 Finally follow up with the next section
 
 
