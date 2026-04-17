@@ -34,7 +34,12 @@ name: Dnsmasq-DHCP
 stage: stable
 ```
 
-These changes can be done by running `make adjust-config-for-main-branch`.
+These changes can be done by running 
+
+```sh
+make adjust-config-for-main-branch
+```
+
 Finally follow up with the next section
 
 
